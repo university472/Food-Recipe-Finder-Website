@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, 0.4)), url(th.jpg);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-box {
+  background: white;
+  max-width: 450px;
+  min-width: 350px;
+  width: 90%;
+  padding: 55px 50px;
+  text-align: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: -2px 2px 15px rgba(0, 0, 0, 0.5);
+  transform: perspective(1000px);
+  transition: transform 0.5s ease;
+}
+
+.form-box h1 {
+  color: green;
+  font-size: 35px;
+  transform: rotateY(0deg);
+  transition: transform 0.3s ease;
+}
+
+.form-box .underline {
+  width: 20px;
+  height: 4px;
+  border-radius: 5px;
+  background: green;
+  margin: 10px auto 50px auto;
+  transition: transform 0.5s;
+}
+
+/* .input-group {
+  display: none; 
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}  */
+
+.input-field {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border: 1px solid #eaeaea;
+  padding: 10px;
+  border-radius: 5px;
+  max-height: 60px;
+  overflow: hidden;
+  transition: max-height 0.5s ease-in-out; /* Ensure smooth transition */
+}
+
+.input-field i {
+  color: green;
+  margin-right: 10px;
+}
+
+.input-field input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 16px; /* Ensure the font size is the same for all input fields */
+  padding: 10px; /* Ensure consistent padding */
+}
+
+.btn-field {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-field button {
+  flex-basis: 50%;
+  justify-content: space-between;
+  border-radius: 30px;
+  background: green;
+  color: white;
+  height: 40px;
+  border: none;
+  outline: 0;
+  cursor: pointer;
+  transition: background 1s, transform 0.3s ease;
+  margin-right: 10px;
+}
+
+.btn-field button:active {
+  transform: scale(0.98);
+}
+
+button.disable {
+  color: #555;
+  background: #eaeaea;
+}
+
+button:focus {
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.5);
+}
+
+input:focus {
+  border: 2px solid green;
+}
+
+/* Ensure all input fields have consistent font size */
+.input-field input {
+  font-size: 16px;
+  padding: 10px; /* Adjust padding to make sure it looks uniform */
+}
+
+/* Add transition for input fields */
+.input-field {
+  transition: all 0.5s ease-in-out;
+}
+
+/* Hide the username input field during sign-in */
+.input-group.namefield {
+  display: block; /* Make the username field visible when sign-up is clicked */
+}
+
+.input-group.emailfield {
+  display: block;
+}
+
+/* Transition effect when changing between the input fields */

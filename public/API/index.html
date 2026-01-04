@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Food Recipe</h1>
+            <form action="/search" method="GET">
+                <label for="search" class="visually-hidden"></label>
+                <input type="text" id="search" placeholder="Search for Recipes..." class="searchbox">
+                <button type="submit" class="searchbtn">Search</button>
+            </form>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="recipecontainer">
+                <h2>Search Your Favourite Recipe</h2>
+            </div>
+            <div class="recipe-details">
+                <button type="button" class="recipeclosebtn">
+                    <i class="uil uil-multiply"></i>
+                </button>
+                <div class="recipedetailscontent"></div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

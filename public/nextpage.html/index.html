@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styel.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <style>
+        /* Dropdown container */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* Dropdown button styling */
+        .dropdown .dropbtn {
+            background-color: transparent;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Dropdown content */
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            border-radius: 5px;
+        }
+
+        .dropdown-content a {
+            color: black;
+            padding: 10px 15px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .dropdown-content a:hover {
+    background-color: #e0e0e0; /* Light Gray */
+    color: #333; /* Dark Gray for text */
+}
+
+
+
+
+        /* Show the dropdown content on hover */
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="navbar">
+            <img src="food_recipe-removebg-preview.png" class="logo">
+            <ul>
+                <li><i class="fa-solid fa-house"></i><a href="#">Home</a></li>
+                <!-- Dropdown for Recipe -->
+                <li class="dropdown">
+                    <i class="fa-solid fa-bowl-food"></i>
+                    <button class="dropbtn">Recipe <i class="fa fa-caret-down"></i></button>
+                    <div class="dropdown-content">
+                        <a href="../FoodRecipe/index.html">Recipe by Name</a>
+                        <a href="http://localhost:3001/">Recipe by Ingredients</a>
+                    </div>
+                </li>
+                <li><i class="fa-solid fa-bowl-food"></i><a href="http://127.0.0.1:5000/">Recipe Recomendation</a></li>
+                <li><i class="fa-regular fa-bookmark"></i><a href="">Favourite</a></li>
+                <li><i class="fa-solid fa-user-plus"></i> <a href="./loginsingup.html">Sign in/sign up</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
